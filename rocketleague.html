@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket League | GameRank</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(rgba(7,14,28,.8),rgba(7,14,28,.94)),
+                url("rocket.jpg") center/cover fixed;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #101b30;
+    border-bottom: 1px solid #35baff;
+}
+
+header h2 {
+    color: #35baff;
+}
+
+a {
+    color: #75d1ff;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 55px;
+}
+
+.hero {
+    padding: 60px 40px;
+    background: linear-gradient(135deg,#123d68,#101b30,#49301e);
+    border: 1px solid #35baff;
+    border-radius: 16px;
+    box-shadow: 0 0 25px #35baff33;
+}
+
+.hero h1 {
+    font-size: 58px;
+    color: #75d1ff;
+    margin: 12px 0;
+}
+
+.hero p {
+    color: #ddd;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.tag {
+    color: #35baff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 23px;
+    background: #168cff;
+    color: white;
+    border-radius: 8px;
+    margin-top: 18px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.button:hover {
+    background: #35baff;
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #75d1ff;
+    margin-bottom: 18px;
+}
+
+p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.rating-card {
+    background: linear-gradient(145deg,#153957,#152034);
+    border: 1px solid #35baff;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 350px;
+    margin-top: 25px;
+    box-shadow: 0 0 15px #35baff22;
+}
+
+.rating-number {
+    font-size: 58px;
+    font-weight: bold;
+    color: #75d1ff;
+}
+
+.rating-number span {
+    font-size: 20px;
+    color: #888;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 165px;
+    background: linear-gradient(145deg,#153957,#111c30);
+    border: 1px solid #286b99;
+    border-radius: 14px;
+    padding: 22px;
+    color: white;
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #75d1ff;
+    box-shadow: 0 0 20px #35baff55;
+}
+
+.card span {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card h3 {
+    color: #75d1ff;
+    margin-top: 12px;
+}
+
+.card p {
+    font-size: 13px;
+}
+
+.highlight {
+    display: block;
+    border: 2px solid #35baff;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: .2s;
+}
+
+.highlight:hover {
+    transform: scale(1.01);
+    box-shadow: 0 0 20px #35baff55;
+}
+
+.highlight img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.player-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 15px;
+}
+
+.player {
+    background: linear-gradient(145deg,#153957,#111c30);
+    border: 1px solid #286b99;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    transition: .2s;
+}
+
+.player:hover {
+    transform: translateY(-5px);
+    border-color: #75d1ff;
+    box-shadow: 0 0 15px #35baff44;
+}
+
+.player h3 {
+    color: #75d1ff;
+}
+
+footer {
+    background: #101b30;
+    border-top: 1px solid #35baff;
+    padding: 25px;
+    text-align: center;
+    color: #888;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 40px 22px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>🎮 GameRank</h2>
+    <a href="index.html">← Back to GameRank</a>
+</header>
+
+<main>
+
+<section class="hero">
+    <span class="tag">ESPORTS • CAR SOCCER • COMPETITION</span>
+    <h1>ROCKET LEAGUE</h1>
+
+    <p>
+        Experience the high-speed world of Rocket League.
+        Combine driving, aerial control, teamwork, and precision
+        to compete in one of gaming's most unique esports.
+    </p>
+
+    <a href="#modes" class="button">Explore Rocket League ↓</a>
+</section>
+
+<section>
+    <h2>About the Game</h2>
+
+    <p>
+        Rocket League is a competitive sports game developed by
+        Psyonix. Players control rocket-powered cars and compete
+        to score goals in a futuristic arena. Master movement,
+        aerial mechanics, and teamwork to climb the ranks.
+    </p>
+
+    <div class="rating-card">
+        <h2>GameRank Rating</h2>
+        <div class="rating-number">9.4<span>/10</span></div>
+        <p>Excellent competitive sports experience</p>
+    </div>
+</section>
+
+<section id="modes">
+    <h2>Explore Game Modes</h2>
+    <p>Discover different ways to compete.</p>
+
+    <div class="grid">
+
+        <a href="rocketleague-overview.html" class="card">
+            <span>CLASSIC MODE</span>
+            <h3>SOCCAR</h3>
+            <p>The classic Rocket League experience. Score goals and outplay opponents.</p>
+        </a>
+
+        <a href="rocketleague-overview.html" class="card">
+            <span>RANKED MODE</span>
+            <h3>COMPETITIVE</h3>
+            <p>Climb the ranks and test your skills against other players.</p>
+        </a>
+
+        <a href="rocketleague-overview.html" class="card">
+            <span>ALTERNATIVE MODE</span>
+            <h3>HOOPS</h3>
+            <p>Take the action to the basketball court and score through elevated hoops.</p>
+        </a>
+
+        <a href="rocketleague-overview.html" class="card">
+            <span>ARCADE MODE</span>
+            <h3>RUMBLE</h3>
+            <p>Use special power-ups to create unpredictable matches.</p>
+        </a>
+
+    </div>
+</section>
+
+<section>
+    <h2>Competitive Rocket League</h2>
+
+    <p>
+        The Rocket League Championship Series (RLCS) brings
+        together the world's best teams and players.
+        Explore professional tournaments and competitive gameplay.
+    </p>
+
+    <a href="rocketleague-competitive.html" class="button">
+        Explore the RLCS →
+    </a>
+</section>
+
+<section>
+    <h2>Gameplay Highlights</h2>
+    <p>Discover incredible aerials, saves, and competitive moments.</p>
+
+    <a href="https://www.youtube.com/results?search_query=rocket+league+professional+highlights"
+       target="_blank" rel="noopener noreferrer" class="highlight">
+        <img src="rocket.jpg" alt="Rocket League gameplay highlights">
+    </a>
+
+    <p>Click the image to discover professional Rocket League highlights.</p>
+</section>
+
+<section>
+    <h2>Popular Professional Players</h2>
+
+    <div class="player-grid">
+
+        <div class="player">
+            <h3>Zen</h3>
+            <p>Professional player</p>
+        </div>
+
+        <div class="player">
+            <h3>Vatira</h3>
+            <p>Professional player</p>
+        </div>
+
+        <div class="player">
+            <h3>Firstkiller</h3>
+            <p>Professional player</p>
+        </div>
+
+        <div class="player">
+            <h3>ApparentlyJack</h3>
+            <p>Professional player</p>
+        </div>
+
+    </div>
+
+    <a href="rocketleague-players.html" class="button">
+        Explore More Players →
+    </a>
+</section>
+
+<section>
+    <h2>GameRank Reviews</h2>
+
+    <p>
+        Explore what makes Rocket League such a unique
+        competitive experience.
+    </p>
+
+    <a href="rocketleague-overview.html" class="button">Game Overview</a>
+    <a href="rocketleague-reviews.html" class="button">Reviews</a>
+</section>
+
+</main>
+
+<footer>
+    GameRank © 2026 | Discover. Play. Dominate.
+</footer>
+
+</body>
+</html>

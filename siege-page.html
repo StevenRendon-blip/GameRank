@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Rainbow Six Siege | GameRank</title>
+    <link rel="stylesheet" href="style.css">
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        background: #0b0b12;
+        color: white;
+        font-family: Arial, sans-serif;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 8%;
+        background: #151520;
+        border-bottom: 1px solid #792cff;
+    }
+
+    header h1 {
+        color: #a855f7;
+    }
+
+    a {
+        color: #b875ff;
+        text-decoration: none;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: 50px auto;
+        padding: 20px;
+    }
+
+    main h1 {
+        color: #b875ff;
+        font-size: 36px;
+    }
+
+    main img {
+        width: 100%;
+        max-height: 420px;
+        object-fit: cover;
+        border-radius: 15px;
+        border: 2px solid #792cff;
+    }
+
+    main h2 {
+        color: #b875ff;
+        margin-top: 35px;
+    }
+
+    main p {
+        color: #ccccd8;
+        line-height: 1.7;
+    }
+ 
+.rating-card {
+    background: #171725;
+    border: 1px solid #792cff;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 30px;
+    max-width: 350px;
+    box-shadow: 0 0 15px rgba(121, 44, 255, 0.2);
+}
+
+.rating-card h2 {
+    margin-top: 0;
+}
+
+.rating-number {
+    font-size: 55px;
+    font-weight: bold;
+    color: #b875ff;
+}
+
+.rating-number span {
+    font-size: 22px;
+    color: #888;
+}
+
+.rating-card p {
+    margin-bottom: 0;
+}
+   
+.operator-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.operator-card {
+    background: #171725;
+    border: 1px solid #792cff;
+    border-radius: 12px;
+    padding: 25px 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #b875ff;
+    transition: 0.2s;
+}
+
+.operator-card:hover {
+    background: #29203d;
+    transform: translateY(-4px);
+}
+.operator-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 18px;
+}
+
+.operator-card {
+    min-height: 190px;
+    background: linear-gradient(145deg, #29213b, #11111b);
+    border: 1px solid #792cff;
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.2s;
+}
+
+.operator-card:hover {
+    transform: translateY(-5px);
+    border-color: #c084fc;
+    box-shadow: 0 0 18px rgba(121, 44, 255, 0.3);
+}
+
+.operator-card span {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.operator-card h3 {
+    color: #c084fc;
+    font-size: 21px;
+    margin: 0;
+}
+</style>
+
+</head>
+<body>
+
+    <header>
+        <h1>🎮 GameRank</h1>
+        <a href="index.html">← Back to GameRank</a>
+    </header>
+
+    <main>
+        <h1>RAINBOW SIX SIEGE</h1>
+
+        <img src="siege.jpg" alt="Rainbow Six Siege">
+
+        <h2>About the Game</h2>
+        <p>
+            A tactical shooter where teamwork, strategy,
+            and skill decide who wins.
+        </p>
+
+        <div class="rating-card">
+    <h2>GameRank Rating</h2>
+    <div class="rating-number">9.2<span>/10</span></div>
+    <p>Excellent tactical shooter</p>
+</div>
+
+       
+<h2>Popular Operators</h2>
+
+<a href="ash.html" class="operator-card ash">
+    <span>ATTACKER</span>
+    <h3>ASH</h3>
+</a>
+
+   <a href="montagne.html" class="operator-card montagne">
+        <span>ATTACKER</span>
+        <h3>MONTAGNE</h3>
+   </a>
+
+    <a href="jager.html" class="operator-card jager">
+        <span>DEFENDER</span>
+        <h3>JÄGER</h3>
+    </a>
+
+    <a href="caveira.html" class="operator-card caveira">
+        <span>DEFENDER</span>
+        <h3>CAVEIRA</h3>
+    </a>
+
+    <a href="azami.html" class="operator-card azami">
+        <span>DEFENDER</span>
+        <h3>AZAMI</h3>
+    </a>
+</div>
+
+
+       <h2>Gameplay Highlights</h2>
+
+<a href="https://www.youtube.com/watch?v=vjhIavg1T8M&t=270s" target="_blank">
+    <img
+       src="siege-clip.jpg"
+        alt="Rainbow Six Siege esports highlights"
+        style="width:100%; border-radius:15px; border:2px solid #792cff;">
+</a>
+
+<h2>Popular Players</h2>
+<p>Jynxzi • Spoit • Stompn</p>
+
+</main>
+
+</body>
+</html>

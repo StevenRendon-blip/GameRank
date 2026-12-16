@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fortnite | GameRank</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(rgba(11,11,18,.78),rgba(11,11,18,.93)),
+                url("fortnite.jpg") center/cover fixed;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #151520;
+    border-bottom: 1px solid #a855f7;
+}
+
+header h2 {
+    color: #c084fc;
+}
+
+a {
+    color: #c084fc;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 55px;
+}
+
+.hero {
+    padding: 60px 40px;
+    background: linear-gradient(135deg,#35205c,#17132a,#173c67);
+    border: 1px solid #a855f7;
+    border-radius: 16px;
+    box-shadow: 0 0 25px #9333ea33;
+}
+
+.hero h1 {
+    font-size: 58px;
+    color: #d8b4fe;
+    margin: 12px 0;
+}
+
+.hero p {
+    color: #ddd;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.tag {
+    color: #c084fc;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 23px;
+    background: #9333ea;
+    color: white;
+    border-radius: 8px;
+    margin-top: 18px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.button:hover {
+    background: #b875ff;
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #c084fc;
+    margin-bottom: 18px;
+}
+
+p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.rating-card {
+    background: linear-gradient(145deg,#302044,#171322);
+    border: 1px solid #a855f7;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 350px;
+    margin-top: 25px;
+    box-shadow: 0 0 15px #9333ea33;
+}
+
+.rating-number {
+    font-size: 58px;
+    font-weight: bold;
+    color: #d8b4fe;
+}
+
+.rating-number span {
+    font-size: 20px;
+    color: #888;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 165px;
+    background: linear-gradient(145deg,#302044,#15111d);
+    border: 1px solid #70449b;
+    border-radius: 14px;
+    padding: 22px;
+    color: white;
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #d8b4fe;
+    box-shadow: 0 0 20px #9333ea55;
+}
+
+.card span {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card h3 {
+    color: #d8b4fe;
+    margin-top: 12px;
+}
+
+.card p {
+    font-size: 13px;
+}
+
+.highlight {
+    display: block;
+    border: 2px solid #a855f7;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: .2s;
+}
+
+.highlight:hover {
+    transform: scale(1.01);
+    box-shadow: 0 0 20px #9333ea55;
+}
+
+.highlight img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.player-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 15px;
+}
+
+.player {
+    background: linear-gradient(145deg,#302044,#15111d);
+    border: 1px solid #70449b;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    transition: .2s;
+}
+
+.player:hover {
+    transform: translateY(-5px);
+    border-color: #d8b4fe;
+    box-shadow: 0 0 15px #9333ea44;
+}
+
+.player h3 {
+    color: #d8b4fe;
+}
+
+footer {
+    background: #151520;
+    border-top: 1px solid #a855f7;
+    padding: 25px;
+    text-align: center;
+    color: #888;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 40px 22px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>🎮 GameRank</h2>
+    <a href="index.html">← Back to GameRank</a>
+</header>
+
+<main>
+
+<section class="hero">
+    <span class="tag">BATTLE ROYALE • COMPETITIVE GAMING</span>
+    <h1>FORTNITE</h1>
+
+    <p>
+        Drop into the island, build your strategy, and compete
+        against players around the world. Explore Fortnite's
+        game modes, professional scene, and unforgettable moments.
+    </p>
+
+    <a href="#modes" class="button">Explore Fortnite ↓</a>
+</section>
+
+<section>
+    <h2>About the Game</h2>
+
+    <p>
+        Fortnite is an online multiplayer game developed by Epic Games.
+        Its Battle Royale mode combines survival, building,
+        strategy, and fast-paced combat. Players can also enjoy
+        Zero Build, Creative experiences, and competitive events.
+    </p>
+
+    <div class="rating-card">
+        <h2>GameRank Rating</h2>
+        <div class="rating-number">9.5<span>/10</span></div>
+        <p>Outstanding multiplayer experience</p>
+    </div>
+</section>
+
+<section id="modes">
+    <h2>Explore Game Modes</h2>
+    <p>Discover different ways to experience Fortnite.</p>
+
+    <div class="grid">
+
+        <a href="fortnite-overview.html" class="card">
+            <span>CLASSIC EXPERIENCE</span>
+            <h3>BATTLE ROYALE</h3>
+            <p>Survive, compete, and fight to become the last player standing.</p>
+        </a>
+
+        <a href="fortnite-overview.html" class="card">
+            <span>NO BUILDING</span>
+            <h3>ZERO BUILD</h3>
+            <p>Focus on movement, positioning, and combat without building.</p>
+        </a>
+
+        <a href="fortnite-overview.html" class="card">
+            <span>CREATIVITY</span>
+            <h3>CREATIVE MODE</h3>
+            <p>Explore community-made maps and unique experiences.</p>
+        </a>
+
+        <a href="fortnite-overview.html" class="card">
+            <span>COOPERATIVE</span>
+            <h3>RELOAD</h3>
+            <p>Experience fast-paced squad-based Battle Royale action.</p>
+        </a>
+
+    </div>
+</section>
+
+<section>
+    <h2>Competitive Fortnite</h2>
+    <p>
+        Fortnite's competitive scene features major tournaments,
+        skilled players, and intense competitions.
+        Discover the players and events shaping the community.
+    </p>
+
+    <a href="fortnite-competitive.html" class="button">
+        Explore Competitive Fortnite →
+    </a>
+</section>
+
+<section>
+    <h2>Gameplay Highlights</h2>
+    <p>Discover incredible plays and competitive Fortnite moments.</p>
+
+    <a href="https://www.youtube.com/results?search_query=fortnite+competitive+highlights"
+       target="_blank" rel="noopener noreferrer" class="highlight">
+        <img src="fortnite.jpg" alt="Fortnite gameplay highlights">
+    </a>
+
+    <p>Click the image to discover Fortnite gameplay highlights.</p>
+</section>
+
+<section>
+    <h2>Popular Professional Players</h2>
+
+    <div class="player-grid">
+
+        <div class="player">
+            <h3>Peterbot</h3>
+            <p>Competitive player</p>
+        </div>
+
+        <div class="player">
+            <h3>Clix</h3>
+            <p>Competitive player</p>
+        </div>
+
+        <div class="player">
+            <h3>MrSavage</h3>
+            <p>Competitive player</p>
+        </div>
+
+        <div class="player">
+            <h3>Pollo</h3>
+            <p>Competitive player</p>
+        </div>
+
+    </div>
+
+    <a href="fortnite-players.html" class="button">
+        Explore More Players →
+    </a>
+</section>
+
+<section>
+    <h2>GameRank Reviews</h2>
+    <p>
+        What makes Fortnite one of gaming's most recognizable
+        multiplayer experiences? Explore our overview and reviews.
+    </p>
+
+    <a href="fortnite-overview.html" class="button">Game Overview</a>
+    <a href="fortnite-reviews.html" class="button">Reviews</a>
+</section>
+
+</main>
+
+<footer>
+    GameRank © 2026 | Discover. Play. Dominate.
+</footer>
+
+</body>
+</html>

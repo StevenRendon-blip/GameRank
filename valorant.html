@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VALORANT | GameRank</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(rgba(11,11,18,.82),rgba(11,11,18,.94)),
+                url("valorant.jpg") center/cover fixed;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #151520;
+    border-bottom: 1px solid #ff4655;
+}
+
+header h1 {
+    color: #ff4655;
+}
+
+a {
+    color: #ff6571;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 55px;
+}
+
+.hero {
+    padding: 55px 35px;
+    background: linear-gradient(145deg,#39202c,#17111c);
+    border: 1px solid #ff4655;
+    border-radius: 16px;
+    box-shadow: 0 0 20px #ff465522;
+}
+
+.hero h1 {
+    font-size: 52px;
+    color: #ff4655;
+    margin: 10px 0;
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.tag {
+    color: #ff6571;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 22px;
+    margin-top: 15px;
+    background: #ff4655;
+    color: white;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.button:hover {
+    background: #ff6571;
+    transform: translateY(-3px);
+}
+
+h2 {
+    color: #ff6571;
+    margin-bottom: 18px;
+}
+
+p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.rating-card {
+    background: linear-gradient(145deg,#30202c,#15111b);
+    border: 1px solid #ff4655;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 350px;
+    margin-top: 25px;
+    box-shadow: 0 0 15px #ff465522;
+}
+
+.rating-number {
+    font-size: 58px;
+    font-weight: bold;
+    color: #ff4655;
+}
+
+.rating-number span {
+    font-size: 20px;
+    color: #888;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 155px;
+    background: linear-gradient(145deg,#30202c,#15111b);
+    border: 1px solid #70404d;
+    border-radius: 14px;
+    padding: 20px;
+    color: white;
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #ff4655;
+    box-shadow: 0 0 20px #ff465544;
+}
+
+.card h3 {
+    color: #ff6571;
+    margin-top: 12px;
+}
+
+.card span {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card p {
+    font-size: 13px;
+}
+
+.highlight {
+    display: block;
+    border: 2px solid #ff4655;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: .2s;
+}
+
+.highlight:hover {
+    transform: scale(1.01);
+    box-shadow: 0 0 20px #ff465544;
+}
+
+.highlight img {
+    width: 100%;
+    display: block;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+.player-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 15px;
+}
+
+.player {
+    background: #211821;
+    border: 1px solid #70404d;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: center;
+    transition: .2s;
+}
+
+.player:hover {
+    border-color: #ff4655;
+    transform: translateY(-4px);
+}
+
+.player h3 {
+    color: #ff6571;
+}
+
+footer {
+    background: #151520;
+    border-top: 1px solid #ff4655;
+    padding: 25px;
+    text-align: center;
+    color: #888;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero {
+        padding: 35px 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎮 GameRank</h1>
+    <a href="index.html">← Back to GameRank</a>
+</header>
+
+<main>
+
+<section class="hero">
+    <span class="tag">TACTICAL FPS • 5V5 COMPETITION</span>
+    <h1>VALORANT</h1>
+    <p>
+        Enter a world where precision, strategy, and unique abilities
+        decide every round. Explore the agents, competitive scene,
+        and players who dominate the battlefield.
+    </p>
+    <a href="#agents" class="button">Explore Agents ↓</a>
+</section>
+
+<section>
+    <h2>About the Game</h2>
+    <p>
+        VALORANT is a tactical 5v5 shooter developed by Riot Games.
+        Players select unique agents with special abilities and
+        compete in rounds where teamwork and accuracy are essential.
+    </p>
+
+    <div class="rating-card">
+        <h2>GameRank Rating</h2>
+        <div class="rating-number">9.3<span>/10</span></div>
+        <p>Excellent competitive shooter</p>
+    </div>
+</section>
+
+<section id="agents">
+    <h2>Explore Agents</h2>
+    <p>Discover agents and their unique roles.</p>
+
+    <div class="grid">
+
+        <a href="valorant-agents.html" class="card">
+            <span>DUELIST</span>
+            <h3>DUELISTS</h3>
+            <p>Lead the attack and create opportunities.</p>
+        </a>
+
+        <a href="valorant-agents.html" class="card">
+            <span>CONTROLLER</span>
+            <h3>CONTROLLERS</h3>
+            <p>Control the battlefield with strategic abilities.</p>
+        </a>
+
+        <a href="valorant-agents.html" class="card">
+            <span>INITIATOR</span>
+            <h3>INITIATORS</h3>
+            <p>Gather information and help teammates enter.</p>
+        </a>
+
+        <a href="valorant-agents.html" class="card">
+            <span>SENTINEL</span>
+            <h3>SENTINELS</h3>
+            <p>Defend areas and protect your team.</p>
+        </a>
+
+    </div>
+</section>
+
+<section>
+    <h2>Competitive Scene</h2>
+    <p>
+        Explore professional VALORANT, major tournaments,
+        competitive teams, and high-level gameplay.
+    </p>
+
+    <a href="valorant-competitive.html" class="button">
+        Explore Competitive VALORANT →
+    </a>
+</section>
+
+<section>
+    <h2>Gameplay Highlights</h2>
+    <p>Watch exciting gameplay from the VALORANT community.</p>
+
+    <a href="https://www.youtube.com/results?search_query=valorant+pro+gameplay+highlights"
+       target="_blank" rel="noopener noreferrer" class="highlight">
+        <img src="valorant.jpg" alt="VALORANT gameplay highlights">
+    </a>
+    <p>Click the image to discover VALORANT gameplay highlights.</p>
+</section>
+
+<section>
+    <h2>Popular Professional Players</h2>
+
+    <div class="player-grid">
+        <div class="player">
+            <h3>TenZ</h3>
+            <p>Professional player</p>
+        </div>
+
+        <div class="player">
+            <h3>aspas</h3>
+            <p>Professional player</p>
+        </div>
+
+        <div class="player">
+            <h3>Derke</h3>
+            <p>Professional player</p>
+        </div>
+
+        <div class="player">
+            <h3>Chronicle</h3>
+            <p>Professional player</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>GameRank Reviews</h2>
+    <p>
+        Want to explore more about VALORANT?
+        Check out our game overview, agents, competitive scene,
+        and community reviews.
+    </p>
+
+    <a href="valorant-overview.html" class="button">Game Overview</a>
+    <a href="valorant-reviews.html" class="button">Reviews</a>
+</section>
+
+</main>
+
+<footer>
+    © 2026 GameRank | Discover. Play. Dominate.
+</footer>
+
+</body>
+</html>
